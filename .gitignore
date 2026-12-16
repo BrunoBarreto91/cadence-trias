@@ -1,0 +1,9 @@
+# Artefatos de execução e de análise estática; não vão para o repo.
+__pycache__/
+*.pyc
+.ruff_cache/
+# Trava de alocação de IDs: ponto de encontro dos processos, criada pela
+# ferramenta; não vai para o repo.
+.ids.json.lock
+# Segredos locais nunca são commitados.
+.env

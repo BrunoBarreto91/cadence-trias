@@ -1,0 +1,4 @@
+# Quebras de linha canônicas (LF) em todo o repositório.
+# Sem isto, o checkout no Windows converte LF em CRLF e os bytes dos
+# arquivos do pacote mudam, divergindo do hash registrado no lock.
+* text=auto eol=lf

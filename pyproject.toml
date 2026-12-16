@@ -1,0 +1,27 @@
+# CADENCE — metadados do projeto e configuração das ferramentas de dev.
+#
+# A ferramenta roda como script (`python pacote/cadence/cadence.py`):
+# não há `[build-system]` porque nada aqui é empacotado ou publicado em
+# índice de pacotes. Este arquivo é só metadados + configuração de
+# ferramentas. Stdlib apenas: sem dependências de runtime.
+
+[project]
+name = "cadence"
+version = "1.4.0"
+description = "Governança para entregas feitas com IA: método, templates e gate determinístico."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "UP"]
+
+[tool.bandit]
+exclude_dirs = ["tests"]
+# B404/B603: o gate delega a verificação de sync via subprocess com lista
+# de argumentos fixa e sem shell — chamada auditada, sem entrada externa
+# no argv.
+skips = ["B404", "B603"]

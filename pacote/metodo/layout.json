@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "roots": {
+    "pacote": "pacote",
+    "metodo": "pacote/metodo",
+    "templates": "pacote/templates",
+    "ferramenta": "pacote/cadence",
+    "ferramenta_instalada": "instancia/ferramenta",
+    "instancia": "instancia",
+    "registros": "registros",
+    "docs": "docs",
+    "tests": "tests",
+    "hooks": ".githooks"
+  },
+  "registros": {
+    "ids": "registros/ids.json",
+    "decisoes": "registros/decisoes",
+    "adrs": "registros/adrs",
+    "specs": "registros/specs",
+    "handoffs": "registros/handoffs",
+    "walkthroughs": "registros/walkthroughs",
+    "handoffs_por_epico": "registros/handoffs/EPC-NNN",
+    "walkthroughs_por_epico": "registros/walkthroughs/EPC-NNN",
+    "features": "registros/features",
+    "features_por_epico": "registros/features/EPC-NNN",
+    "contexto": "registros/project-context.md",
+    "assinatura_codigo": "registros/code-signature.md",
+    "seguranca_conformidade": "registros/security-compliance.md",
+    "historico": "registros/historico",
+    "manifest_historico": "registros/historico/manifest.json",
+    "orientacao": "registros/orientacao-inicial.md"
+  },
+  "lock": "cadence.lock"
+}
